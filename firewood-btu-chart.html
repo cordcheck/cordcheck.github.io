@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firewood BTU Chart: Heat and Weight for 16 Kinds of Wood</title>
+<meta name="description" content="See how much heat is in a cord of oak, ash, maple, pine and twelve more, what it weighs green or dry, and whether your truck can carry it.">
+<link rel="canonical" href="https://cordcheck.github.io/firewood-btu-chart.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cord Check">
+<meta property="og:title" content="Firewood BTU Chart: Heat and Weight for 16 Kinds of Wood">
+<meta property="og:description" content="See how much heat is in a cord of oak, ash, maple, pine and twelve more, what it weighs green or dry, and whether your truck can carry it.">
+<meta property="og:url" content="https://cordcheck.github.io/firewood-btu-chart.html">
+<meta property="og:image" content="https://cordcheck.github.io/share/heat.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d1b17">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="pic/park-xs.webp" media="(max-width:600px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/hepta.woff2" crossorigin>
+<link rel="stylesheet" href="base.css?v=mybicref">
+<link rel="stylesheet" href="tool.css?v=mybicref">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["WebPage","LearningResource"],"name":"Firewood BTU Chart: Heat and Weight for 16 Kinds of Wood","url":"https://cordcheck.github.io/firewood-btu-chart.html","description":"See how much heat is in a cord of oak, ash, maple, pine and twelve more, what it weighs green or dry, and whether your truck can carry it.","learningResourceType":"Tutorial","isAccessibleForFree":true,"inLanguage":"en","image":"https://cordcheck.github.io/share/heat.jpg","isPartOf":{"@id":"https://cordcheck.github.io/#site"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cord Check","item":"https://cordcheck.github.io/"},{"@type":"ListItem","position":2,"name":"Which wood burns hottest?","item":"https://cordcheck.github.io/firewood-btu-chart.html"}]}]}</script>
+</head>
+<body class="k k-heat">
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false"><symbol id="i-drag" viewBox="0 0 24 24"><path d="M5 19L19 5M12 5h7v7M12 19H5v-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-ok" viewBox="0 0 24 24"><path d="M4 13l5 5L20 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<a class="skip" href="#main">Skip to the page</a>
+<div class="top"><a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 25a13 13 0 0 1 26 0z" fill="#f0b429"/><path d="M16 25V12M16 25L7 17M16 25l9-8" stroke="#1d1b17" stroke-width="2"/><path d="M8 25a8 8 0 0 1 16 0" fill="none" stroke="#1d1b17" stroke-width="1.6"/><path d="M2 25h28" stroke="#fff" stroke-width="2.6"/></svg>Cord Check</a>
+<nav class="wide" aria-label="Pages"><a href="how-much-is-a-cord-of-wood.html">Is it a cord?</a><a href="face-cord-vs-full-cord.html">Face cord or full</a><a href="cord-of-wood-price.html">Compare prices</a><a href="firewood-btu-chart.html" aria-current="page">Heat and weight</a><a href="how-to-stack-firewood.html">Stack and dry</a></nav><details class="menu"><summary>Pages</summary><nav aria-label="Pages"><a href="how-much-is-a-cord-of-wood.html">Is it a cord?</a><a href="face-cord-vs-full-cord.html">Face cord or full</a><a href="cord-of-wood-price.html">Compare prices</a><a href="firewood-btu-chart.html" aria-current="page">Heat and weight</a><a href="how-to-stack-firewood.html">Stack and dry</a></nav></details></div>
+<main id="main">
+<div class="bench">
+  <div class="ask">
+    <h1>Which wood gives the most heat?</h1>
+    <p class="lead">A cord measures space, not heat. Pick a wood and see what’s in the pile.</p>
+    <form id="f" autocomplete="off" novalidate>
+      <label>Wood<select name="wood"></select></label>
+      <fieldset><legend>How much</legend><div class="seg four"><label><input type="radio" name="amt" value="1"><span>1 cord</span></label><label><input type="radio" name="amt" value="0.5"><span>½</span></label><label><input type="radio" name="amt" value="0.3333333" checked><span>⅓</span></label><label><input type="radio" name="amt" value="0.25"><span>¼</span></label></div></fieldset>
+      <fieldset><legend>How wet</legend><div class="seg two"><label><input type="radio" name="wet" value="1" checked><span>Fresh cut</span></label><label><input type="radio" name="wet" value="0"><span>Dry</span></label></div></fieldset>
+      <label>What your truck can carry<span class="num"><input name="load" inputmode="decimal" value="1500"><i>lb</i></span></label>
+      <p class="note">It’s on the sticker inside the driver’s door. Take off the weight of everyone riding.</p>
+    </form>
+  </div>
+  <div class="view">
+    <div class="yard" id="yard"><canvas role="img" id="pic" aria-label="A stack of firewood"></canvas><span class="size len" hidden aria-hidden="true"><b></b></span><span class="size high" hidden aria-hidden="true"><b></b></span></div>
+    <output class="sign" id="sign" for="f"><span class="got"><b id="got"></b><span id="unit">million BTU</span></span><span class="verdict"><b id="head"></b><span id="text"></span></span></output>
+  </div>
+</div>
+<div class="page">
+  <section>
+    <h2>One log is a million BTU</h2>
+    <p>Each row is one full cord of dry wood <a href="#s1">[1]</a>. Pick one to put it in the yard.</p>
+    <ol class="bars" id="bars"></ol>
+  </section>
+  <section>
+    <h2>The numbers</h2>
+    <div class="table"><table><thead><tr><th scope="col">Full cord of</th><th scope="col">Million BTU, dry</th><th scope="col">Pounds, dry</th><th scope="col">Pounds, fresh cut</th></tr></thead><tbody><tr><th scope="row">Oak, white</th><td>29.1</td><td>4,200</td><td>5,573</td></tr><tr><th scope="row">Locust, black</th><td>27.9</td><td>4,016</td><td>4,616</td></tr><tr><th scope="row">Apple</th><td>27.0</td><td>3,888</td><td>4,850</td></tr><tr><th scope="row">Oak, red</th><td>24.6</td><td>3,528</td><td>4,888</td></tr><tr><th scope="row">Ash, white</th><td>24.2</td><td>3,472</td><td>3,952</td></tr><tr><th scope="row">Walnut, black</th><td>22.2</td><td>3,192</td><td>4,584</td></tr><tr><th scope="row">Hackberry</th><td>21.2</td><td>3,048</td><td>3,984</td></tr><tr><th scope="row">Birch</th><td>20.8</td><td>2,992</td><td>4,312</td></tr><tr><th scope="row">Douglas-fir</th><td>20.7</td><td>2,970</td><td>3,319</td></tr><tr><th scope="row">Cherry</th><td>20.4</td><td>2,928</td><td>3,696</td></tr><tr><th scope="row">Elm, American</th><td>20.0</td><td>2,872</td><td>4,456</td></tr><tr><th scope="row">Maple, silver</th><td>19.0</td><td>2,752</td><td>3,904</td></tr><tr><th scope="row">Pine, ponderosa</th><td>16.2</td><td>2,336</td><td>3,600</td></tr><tr><th scope="row">Cottonwood</th><td>15.8</td><td>2,272</td><td>4,640</td></tr><tr><th scope="row">Spruce</th><td>15.5</td><td>2,240</td><td>2,800</td></tr><tr><th scope="row">Basswood</th><td>13.8</td><td>1,984</td><td>4,404</td></tr></tbody></table></div>
+  </section>
+  <section class="two">
+    <div><h2>Best wood to burn</h2><p>For a long, hot fire, pick the dense ones: oak, locust, apple and ash. For getting a fire started, the light ones catch faster <a href="#s2">[2]</a>. Pound for pound they all hold about the same heat <a href="#s3">[3]</a>. Dense wood just packs more pounds into the stack.</p></div>
+    <div><h2>Dry beats fancy</h2><p>Fresh wood can be close to half water by weight <a href="#s2">[2]</a>, and the fire has to boil that off before it warms you. A dry stack of maple will treat you better than a wet stack of oak. <a href="how-to-stack-firewood.html">When will yours be ready?</a></p></div>
+  </section>
+  <section>
+    <h2>Don’t trust the space in the bed</h2>
+    <p>A full-size pickup can hold more fresh oak than it can safely carry. Kentucky’s forestry extension works it out at up to 4,500 pounds <a href="#s2">[2]</a>. The Bureau of Land Management says a full cord can weigh as much as 5,000 <a href="#s4">[4]</a>. Our table puts fresh white oak higher still, at 5,573. Make two trips.</p>
+  </section>
+  <section class="sources">
+    <h2>Where this comes from</h2>
+    <ul class="differ"><li><b>Heat per cord.</b> Published tables differ by a few percent, because the wood, the water in it and the stacking all vary. We use one table for everything here, so the woods compare fairly <a href="#s1">[1]</a>.</li></ul>
+    <ol class="refs">
+      <li id="s1"><a href="https://extension.usu.edu/forestry/resources/forest-products/wood-heating">Utah State University Extension, Wood Heating</a>. Table 1.</li>
+      <li id="s2"><a href="https://forestry.mgcafe.uky.edu/measuring-stacking-firewood">University of Kentucky, Measuring and stacking firewood</a>.</li>
+      <li id="s3">Oregon State University Extension, EC 1628, Home Heating Fuels.</li>
+      <li id="s4"><a href="https://forestproducts.blm.gov/miscapi/GetAttachment?attachmentid=1153">Bureau of Land Management, How to Measure Fuelwood (PDF)</a>.</li>
+    </ol>
+    <p class="small">Opened and read on December 31, 2026.</p>
+  </section>
+</div>
+</main>
+<footer class="foot">
+<div class="next"><h2>More about your wood</h2><ul><li><a href="how-much-is-a-cord-of-wood.html"><img src="img/cord.webp" width="640" height="400" alt="" loading="lazy" fetchpriority="low"><b>How much is a cord?</b></a></li><li><a href="face-cord-vs-full-cord.html"><img src="img/names.webp" width="640" height="400" alt="" loading="lazy" fetchpriority="low"><b>Face cord, rick or full cord?</b></a></li><li><a href="cord-of-wood-price.html"><img src="img/price.webp" width="640" height="400" alt="" loading="lazy" fetchpriority="low"><b>Which load is cheaper?</b></a></li><li><a href="how-to-stack-firewood.html"><img src="img/stack.webp" width="640" height="400" alt="" loading="lazy" fetchpriority="low"><b>When will it be dry?</b></a></li></ul></div>
+<nav aria-label="All pages"><a href="index.html">Home</a><a href="how-much-is-a-cord-of-wood.html">Is it a cord?</a><a href="face-cord-vs-full-cord.html">Face cord or full</a><a href="cord-of-wood-price.html">Compare prices</a><a href="firewood-btu-chart.html" aria-current="page">Heat and weight</a><a href="how-to-stack-firewood.html">Stack and dry</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+<p>The sizes and prices you type stay on your device.</p>
+</footer>
+<script src="js/heat.js?v=mybicref" defer></script>
+<script src="js/stats.js?v=mybicref" defer></script>
+</body>
+</html>

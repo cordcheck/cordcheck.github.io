@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cord of Wood Price: Compare Two Firewood Offers</title>
+<meta name="description" content="One seller quotes a face cord, another a full cord. Put both in and see the price per cord, and what each costs for the heat you get.">
+<link rel="canonical" href="https://cordcheck.github.io/cord-of-wood-price.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cord Check">
+<meta property="og:title" content="Cord of Wood Price: Compare Two Firewood Offers">
+<meta property="og:description" content="One seller quotes a face cord, another a full cord. Put both in and see the price per cord, and what each costs for the heat you get.">
+<meta property="og:url" content="https://cordcheck.github.io/cord-of-wood-price.html">
+<meta property="og:image" content="https://cordcheck.github.io/share/price.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d1b17">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="pic/park-xs.webp" media="(max-width:600px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/hepta.woff2" crossorigin>
+<link rel="stylesheet" href="base.css?v=mybicref">
+<link rel="stylesheet" href="tool.css?v=mybicref">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["WebPage","LearningResource"],"name":"Cord of Wood Price: Compare Two Firewood Offers","url":"https://cordcheck.github.io/cord-of-wood-price.html","description":"One seller quotes a face cord, another a full cord. Put both in and see the price per cord, and what each costs for the heat you get.","learningResourceType":"Tutorial","isAccessibleForFree":true,"inLanguage":"en","image":"https://cordcheck.github.io/share/price.jpg","isPartOf":{"@id":"https://cordcheck.github.io/#site"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cord Check","item":"https://cordcheck.github.io/"},{"@type":"ListItem","position":2,"name":"Which load is cheaper?","item":"https://cordcheck.github.io/cord-of-wood-price.html"}]}]}</script>
+</head>
+<body class="k k-price">
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false"><symbol id="i-drag" viewBox="0 0 24 24"><path d="M5 19L19 5M12 5h7v7M12 19H5v-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-ok" viewBox="0 0 24 24"><path d="M4 13l5 5L20 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<a class="skip" href="#main">Skip to the page</a>
+<div class="top"><a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 25a13 13 0 0 1 26 0z" fill="#f0b429"/><path d="M16 25V12M16 25L7 17M16 25l9-8" stroke="#1d1b17" stroke-width="2"/><path d="M8 25a8 8 0 0 1 16 0" fill="none" stroke="#1d1b17" stroke-width="1.6"/><path d="M2 25h28" stroke="#fff" stroke-width="2.6"/></svg>Cord Check</a>
+<nav class="wide" aria-label="Pages"><a href="how-much-is-a-cord-of-wood.html">Is it a cord?</a><a href="face-cord-vs-full-cord.html">Face cord or full</a><a href="cord-of-wood-price.html" aria-current="page">Compare prices</a><a href="firewood-btu-chart.html">Heat and weight</a><a href="how-to-stack-firewood.html">Stack and dry</a></nav><details class="menu"><summary>Pages</summary><nav aria-label="Pages"><a href="how-much-is-a-cord-of-wood.html">Is it a cord?</a><a href="face-cord-vs-full-cord.html">Face cord or full</a><a href="cord-of-wood-price.html" aria-current="page">Compare prices</a><a href="firewood-btu-chart.html">Heat and weight</a><a href="how-to-stack-firewood.html">Stack and dry</a></nav></details></div>
+<main id="main">
+<div class="bench">
+  <div class="ask">
+    <h1>Which load of firewood is cheaper?</h1>
+    <p class="lead">Type in two offers. We turn both into full cords.</p>
+    <form id="f" autocomplete="off" novalidate>
+      <fieldset class="offer"><legend>First seller</legend>
+        <div class="pairs wideleft"><label>Amount<select name="a_what"><option value="1,3,16">Full cord</option><option value="0.5,1,24">Half cord</option><option value="0.3333333,1,16" selected>Face cord, 16 in</option><option value="0.25,1,12">Face cord, 12 in</option><option value="0.5,1,24">Face cord, 24 in</option><option value="0.25,1,12">Quarter cord</option></select></label><label>Price<span class="num pre"><i>$</i><input name="a_price" inputmode="decimal" value="120"></span></label></div>
+        <label>Wood<select name="a_wood"></select></label>
+      </fieldset>
+      <fieldset class="offer"><legend>Second seller</legend>
+        <div class="pairs wideleft"><label>Amount<select name="b_what"><option value="1,3,16" selected>Full cord</option><option value="0.5,1,24">Half cord</option><option value="0.3333333,1,16">Face cord, 16 in</option><option value="0.25,1,12">Face cord, 12 in</option><option value="0.5,1,24">Face cord, 24 in</option><option value="0.25,1,12">Quarter cord</option></select></label><label>Price<span class="num pre"><i>$</i><input name="b_price" inputmode="decimal" value="310"></span></label></div>
+        <label>Wood<select name="b_wood"></select></label>
+      </fieldset>
+    </form>
+  </div>
+  <div class="view">
+    <div class="yard" id="yard"><canvas role="img" id="pic" aria-label="The two loads side by side"></canvas><span class="ticket" id="ta" aria-hidden="true"><b></b></span><span class="ticket" id="tb" aria-hidden="true"><b></b></span></div>
+    <output class="sign duo" id="sign" for="f"><span class="cols"><span id="ca"><i>First</i><b></b><em>a cord</em><small></small></span><span id="cb"><i>Second</i><b></b><em>a cord</em><small></small></span></span><span class="verdict"><b id="head"></b><span id="text"></span></span></output>
+  </div>
+</div>
+<div class="page">
+  <section class="two">
+    <div><h2>Two prices to look at</h2><p>The price per cord tells you who sells the most wood for the money. The price per million BTU tells you who sells the most heat <a href="#s2">[2]</a>. A cord of dense oak holds more heat than a cord of soft maple, so the dearer load can be the cheaper one to burn. <a href="firewood-btu-chart.html">See all sixteen woods</a>.</p></div>
+    <div><h2>Green or dry?</h2><p>Our heat numbers are for dry wood. If one load is green, you’ll wait months before it burns well, and that’s usually why it’s cheaper. <a href="how-to-stack-firewood.html">Count the months here</a>.</p></div>
+  </section>
+  <section>
+    <h2>What does a cord cost?</h2>
+    <p>It depends on where you live, and we don’t have a national average we can stand behind. Here’s one real price list.</p>
+    <div class="table"><table><thead><tr><th scope="col">Great Works Regional Land Trust, Maine, 2026</th><th scope="col">Full cord</th><th scope="col">Half cord</th></tr></thead><tbody><tr><th scope="row">Green mixed hardwood</th><td>$300</td><td>$175</td></tr><tr><th scope="row">Seasoned mixed hardwood</th><td>$410</td><td>$240</td></tr></tbody></table></div>
+    <p>It’s cut to 16 inches, split and delivered nearby <a href="#s1">[1]</a>. Two half cords cost more than one cord, which is common. Compare your sellers with each other, not with this.</p>
+  </section>
+  <section>
+    <h2>Make the offers match first</h2>
+    <ul class="plain"><li><b>Delivery.</b> Add it to the price if one seller charges for it.</li><li><b>Stacking.</b> Dumped on the drive and stacked by the shed aren’t the same job.</li><li><b>Piece length.</b> Wood that’s too long for your stove is no bargain.</li><li><b>“Truckload.”</b> Nobody can compare it. <a href="how-much-is-a-cord-of-wood.html">Measure the bed</a>, or ask how many cords it holds.</li></ul>
+  </section>
+  <section class="sources">
+    <h2>Where this comes from</h2>
+    <ol class="refs"><li id="s1"><a href="https://gwrlt.org/order-cordwood/">Great Works Regional Land Trust, Order cordwood</a>. One seller’s 2026 list. The seasoned wood was marked sold out.</li><li id="s2"><a href="https://extension.usu.edu/forestry/resources/forest-products/wood-heating">Utah State University Extension, Wood Heating</a>. Heat in a cord of dry wood, by species.</li></ol>
+    <p class="small">Opened and read on December 31, 2026. We have no link with the sellers named here.</p>
+  </section>
+</div>
+</main>
+<footer class="foot">
+<div class="next"><h2>More about your wood</h2><ul><li><a href="how-much-is-a-cord-of-wood.html"><img src="img/cord.webp" width="640" height="400" alt="" loading="lazy" fetchpriority="low"><b>How much is a cord?</b></a></li><li><a href="face-cord-vs-full-cord.html"><img src="img/names.webp" width="640" height="400" alt="" loading="lazy" fetchpriority="low"><b>Face cord, rick or full cord?</b></a></li><li><a href="firewood-btu-chart.html"><img src="img/heat.webp" width="640" height="400" alt="" loading="lazy" fetchpriority="low"><b>Which wood burns hottest?</b></a></li><li><a href="how-to-stack-firewood.html"><img src="img/stack.webp" width="640" height="400" alt="" loading="lazy" fetchpriority="low"><b>When will it be dry?</b></a></li></ul></div>
+<nav aria-label="All pages"><a href="index.html">Home</a><a href="how-much-is-a-cord-of-wood.html">Is it a cord?</a><a href="face-cord-vs-full-cord.html">Face cord or full</a><a href="cord-of-wood-price.html" aria-current="page">Compare prices</a><a href="firewood-btu-chart.html">Heat and weight</a><a href="how-to-stack-firewood.html">Stack and dry</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+<p>The sizes and prices you type stay on your device.</p>
+</footer>
+<script src="js/price.js?v=mybicref" defer></script>
+<script src="js/stats.js?v=mybicref" defer></script>
+</body>
+</html>

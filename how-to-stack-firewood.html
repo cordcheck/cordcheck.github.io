@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Stack Firewood, and When It Will Be Ready to Burn</title>
+<meta name="description" content="Set up your stack, see what’s slowing it down, and count the months from the day you split it. Off the ground, covered on top, open at the sides.">
+<link rel="canonical" href="https://cordcheck.github.io/how-to-stack-firewood.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cord Check">
+<meta property="og:title" content="How to Stack Firewood, and When It Will Be Ready to Burn">
+<meta property="og:description" content="Set up your stack, see what’s slowing it down, and count the months from the day you split it. Off the ground, covered on top, open at the sides.">
+<meta property="og:url" content="https://cordcheck.github.io/how-to-stack-firewood.html">
+<meta property="og:image" content="https://cordcheck.github.io/share/stack.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d1b17">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="pic/park-xs.webp" media="(max-width:600px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/hepta.woff2" crossorigin>
+<link rel="stylesheet" href="base.css?v=mybicref">
+<link rel="stylesheet" href="tool.css?v=mybicref">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["WebPage","LearningResource"],"name":"How to Stack Firewood, and When It Will Be Ready to Burn","url":"https://cordcheck.github.io/how-to-stack-firewood.html","description":"Set up your stack, see what’s slowing it down, and count the months from the day you split it. Off the ground, covered on top, open at the sides.","learningResourceType":"Tutorial","isAccessibleForFree":true,"inLanguage":"en","image":"https://cordcheck.github.io/share/stack.jpg","isPartOf":{"@id":"https://cordcheck.github.io/#site"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cord Check","item":"https://cordcheck.github.io/"},{"@type":"ListItem","position":2,"name":"When will it be dry?","item":"https://cordcheck.github.io/how-to-stack-firewood.html"}]}]}</script>
+</head>
+<body class="k k-stack">
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false"><symbol id="i-drag" viewBox="0 0 24 24"><path d="M5 19L19 5M12 5h7v7M12 19H5v-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-ok" viewBox="0 0 24 24"><path d="M4 13l5 5L20 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<a class="skip" href="#main">Skip to the page</a>
+<div class="top"><a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 25a13 13 0 0 1 26 0z" fill="#f0b429"/><path d="M16 25V12M16 25L7 17M16 25l9-8" stroke="#1d1b17" stroke-width="2"/><path d="M8 25a8 8 0 0 1 16 0" fill="none" stroke="#1d1b17" stroke-width="1.6"/><path d="M2 25h28" stroke="#fff" stroke-width="2.6"/></svg>Cord Check</a>
+<nav class="wide" aria-label="Pages"><a href="how-much-is-a-cord-of-wood.html">Is it a cord?</a><a href="face-cord-vs-full-cord.html">Face cord or full</a><a href="cord-of-wood-price.html">Compare prices</a><a href="firewood-btu-chart.html">Heat and weight</a><a href="how-to-stack-firewood.html" aria-current="page">Stack and dry</a></nav><details class="menu"><summary>Pages</summary><nav aria-label="Pages"><a href="how-much-is-a-cord-of-wood.html">Is it a cord?</a><a href="face-cord-vs-full-cord.html">Face cord or full</a><a href="cord-of-wood-price.html">Compare prices</a><a href="firewood-btu-chart.html">Heat and weight</a><a href="how-to-stack-firewood.html" aria-current="page">Stack and dry</a></nav></details></div>
+<main id="main">
+<div class="bench">
+  <div class="ask">
+    <h1>How to stack firewood so it dries</h1>
+    <p class="lead">Set it up like yours. We’ll tell you what to fix and when to test it.</p>
+    <form id="f" autocomplete="off" novalidate>
+      <fieldset><legend>What’s under it?</legend><div class="seg two"><label><input type="radio" name="base" value="ground" checked><span>Bare ground</span></label><label><input type="radio" name="base" value="rack"><span>Rack or pallets</span></label></div></fieldset>
+      <fieldset><legend>What’s over it?</legend><div class="seg three"><label><input type="radio" name="cover" value="none"><span>Nothing</span></label><label><input type="radio" name="cover" value="top"><span>Top only</span></label><label><input type="radio" name="cover" value="all" checked><span>All of it</span></label></div></fieldset>
+      <fieldset><legend>How many rows, touching?</legend><div class="seg three"><label><input type="radio" name="rows" value="1"><span>1</span></label><label><input type="radio" name="rows" value="2"><span>2</span></label><label><input type="radio" name="rows" value="3" checked><span>3</span></label></div></fieldset>
+      <div class="pairs wideright"><label>Stacked in<select name="month"></select></label><label>Kind of wood<select name="kind"><option value="soft">Pine, fir, spruce</option><option value="mix">Not sure or mixed</option><option value="hard" selected>Oak, hickory</option></select></label></div>
+    </form>
+  </div>
+  <div class="view">
+    <div class="yard" id="yard"><canvas role="img" id="pic" aria-label="Your stack of firewood"></canvas><img class="tarp" id="tarp" src="pic/tarp-all-3.webp" alt="" hidden></div>
+    <output class="sign dry" id="sign" for="f"><span class="got"><span id="unit">Test it from</span><b id="got"></b></span><span class="verdict"><b id="head"></b><span id="text"></span></span></output>
+  </div>
+</div>
+<script src="data/tarps.js"></script>
+<div class="page">
+  <section>
+    <h2>Five things that matter</h2>
+    <ol class="plain count">
+      <li><b>Split it first.</b> Water leaves through cut wood much faster than through bark. Pieces more than 10 inches across won’t dry properly whole <a href="#s4">[4]</a>.</li>
+      <li><b>Keep it off the ground.</b> Pallets or a pair of two-by-fours will do <a href="#s2">[2]</a> <a href="#s3">[3]</a>. Wood on soil soaks up water, and termites like it there <a href="#s5">[5]</a>. Keep the stack away from the house, too <a href="#s2">[2]</a> <a href="#s5">[5]</a>.</li>
+      <li><b>Let the wind through.</b> One row dries faster than three pushed together. Sun and wind both help <a href="#s6">[6]</a>.</li>
+      <li><b>Cover the top, not the sides.</b> The EPA’s advice is plain: covering the sides traps moisture <a href="#s1">[1]</a>.</li>
+      <li><b>Hold up the ends.</b> Use posts, or lay the pieces crosswise at each end like a log cabin. Keep it low enough that nobody gets hurt if it falls.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>How long does firewood take?</h2>
+    <p>Nobody agrees on one number, because your weather and your wood decide. Here’s what each source says.</p>
+    <div class="table"><table><thead><tr><th scope="col">Source</th><th scope="col">Time</th></tr></thead><tbody>
+      <tr><th scope="row">EPA Burn Wise</th><td>At least 6 months <a href="#s1">[1]</a></td></tr><tr><th scope="row">Illinois Extension</th><td>At least 6 to 9 months <a href="#s4">[4]</a></td></tr><tr><th scope="row">Missouri Extension</th><td>About a year to reach 20% <a href="#s5">[5]</a></td></tr><tr><th scope="row">University of Kentucky</th><td>At least a year <a href="#s3">[3]</a></td></tr><tr><th scope="row">Maine Forest Service</th><td>Several months, up to a year or more for dense hardwoods <a href="#s6">[6]</a></td></tr><tr><th scope="row">Oregon State</th><td>One dry summer, and two is better <a href="#s7">[7]</a></td></tr></tbody></table></div>
+    <p><b>Did it sit through winter?</b> Give it longer than our date says. Wood barely dries when the days stay below zero, and time spent below freezing slows it down after the thaw <a href="#s2">[2]</a>.</p>
+  </section>
+  <section class="two">
+    <div><h2>How to tell it’s dry</h2><p>Split a piece and press a moisture meter into the fresh side. Under 20% is ready <a href="#s1">[1]</a>. No meter? Dry wood is darker and lighter to lift, and two pieces knocked together sound hollow <a href="#s1">[1]</a>. Cracks in the ends are a good sign <a href="#s8">[8]</a>, but they don’t prove it’s ready <a href="#s2">[2]</a>.</p></div>
+    <div><h2>Don’t dry it indoors</h2><p>A cord of wet red oak gives off more than 1,400 pounds of water as it dries <a href="#s3">[3]</a>. In a garage or basement that ends up on the windows and walls. Bring in a few days’ worth at a time.</p></div>
+  </section>
+  <section class="sources">
+    <h2>Where this comes from</h2>
+    <ul class="differ"><li><b>Our dates.</b> For pine, fir and spruce we count 6 months, then 9. For mixed wood, 6 and 12. For dense hardwoods, 12 and 18. That’s how we read the sources above, not a rule from any of them. We count every month the same, winter or summer. A meter beats a calendar.</li><li><b>What we add.</b> Bare ground, a full cover or rows packed together don’t change our dates. They mean you should trust them less.</li></ul>
+    <ol class="refs">
+      <li id="s1"><a href="https://www.epa.gov/burnwise/best-wood-burning-practices">EPA Burn Wise, Best Wood-Burning Practices</a>. Kept as a record. The EPA stopped updating it in October 2025.</li>
+      <li id="s2"><a href="https://www.uaf.edu/ces/publications/database/energy/files/pdfs/FWM-00122-Drying-Firewood-ADA.pdf">University of Alaska Fairbanks, Drying Firewood (PDF)</a>.</li>
+      <li id="s3"><a href="https://forestry.mgcafe.uky.edu/measuring-stacking-firewood">University of Kentucky, Measuring and stacking firewood</a>.</li>
+      <li id="s4"><a href="https://extension.illinois.edu/blogs/over-garden-fence/2020-12-27-how-measure-and-handle-firewood">Illinois Extension, How to measure and handle firewood</a>.</li>
+      <li id="s5"><a href="https://extension.missouri.edu/publications/g5452">University of Missouri Extension, G5452</a>. Buying cordwood.</li>
+      <li id="s6"><a href="https://www3.maine.gov/dacf/mfs/projects/woodheatmaine/downloads/firewoodfacts2.pdf">Maine Forest Service, Firewood Facts, 2017 (PDF)</a>.</li>
+      <li id="s7">Oregon State University Extension, EC 1628, Home Heating Fuels.</li>
+      <li id="s8"><a href="https://extension.illinois.edu/firewood/buying-and-selling">Illinois Extension, Buying and selling firewood</a>.</li>
+    </ol>
+    <p class="small">Opened and read on December 31, 2026.</p>
+  </section>
+</div>
+</main>
+<footer class="foot">
+<div class="next"><h2>More about your wood</h2><ul><li><a href="how-much-is-a-cord-of-wood.html"><img src="img/cord.webp" width="640" height="400" alt="" loading="lazy" fetchpriority="low"><b>How much is a cord?</b></a></li><li><a href="face-cord-vs-full-cord.html"><img src="img/names.webp" width="640" height="400" alt="" loading="lazy" fetchpriority="low"><b>Face cord, rick or full cord?</b></a></li><li><a href="cord-of-wood-price.html"><img src="img/price.webp" width="640" height="400" alt="" loading="lazy" fetchpriority="low"><b>Which load is cheaper?</b></a></li><li><a href="firewood-btu-chart.html"><img src="img/heat.webp" width="640" height="400" alt="" loading="lazy" fetchpriority="low"><b>Which wood burns hottest?</b></a></li></ul></div>
+<nav aria-label="All pages"><a href="index.html">Home</a><a href="how-much-is-a-cord-of-wood.html">Is it a cord?</a><a href="face-cord-vs-full-cord.html">Face cord or full</a><a href="cord-of-wood-price.html">Compare prices</a><a href="firewood-btu-chart.html">Heat and weight</a><a href="how-to-stack-firewood.html" aria-current="page">Stack and dry</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+<p>The sizes and prices you type stay on your device.</p>
+</footer>
+<script src="js/stack.js?v=mybicref" defer></script>
+<script src="js/stats.js?v=mybicref" defer></script>
+</body>
+</html>
